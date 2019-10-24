@@ -4,4 +4,6 @@
 
 [inceptionv3](https://github.com/axinc-ai/ailia-models/wiki/inceptionv3)
 
+[gazeml](https://github.com/axinc-ai/ailia-models/wiki/gazeml)
+
 [3d-pose-baseline](https://github.com/axinc-ai/ailia-models/wiki/3d-pose-baseline)
