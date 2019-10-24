@@ -2,4 +2,6 @@
 
 [mobilenetv2](https://github.com/axinc-ai/ailia-models/wiki/mobilenetv2)
 
+[inceptionv3](https://github.com/axinc-ai/ailia-models/wiki/inceptionv3)
+
 [3d-pose-baseline](https://github.com/axinc-ai/ailia-models/wiki/3d-pose-baseline)
