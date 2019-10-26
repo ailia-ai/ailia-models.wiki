@@ -8,6 +8,6 @@ from torchvision import datasets, models, transforms
 
 inceptionv3 = models.inception.inception_v3(pretrained=True)
 
-x = Variable(torch.randn(1, 3, 224, 224))
+x = Variable(torch.randn(1, 3, 299, 299))
 torch.onnx.export(inceptionv3, x, 'inception_v3.onnx', verbose=True, opset_version=10)
 ```
