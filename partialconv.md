@@ -1,4 +1,4 @@
-Export script for partialconv## 
+Export script for partialconv
 ```python
 import argparse
 import os   
