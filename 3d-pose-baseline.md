@@ -1,6 +1,6 @@
 Export script for 3d-pose-baseline.
 
-```
+```python
 frozen_graph_def = tf.graph_util.convert_variables_to_constants(sess,sess.graph.as_graph_def(),["linear_model/add_1"])
 
 import tf2onnx
