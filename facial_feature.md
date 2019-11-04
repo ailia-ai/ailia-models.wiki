@@ -1,6 +1,6 @@
 Export script for facial_feature.
 
-```
+```python
 import torch
 import sys
 from torch.autograd import Variable
