@@ -10,4 +10,4 @@
 
 [facial_feature](https://github.com/axinc-ai/ailia-models/wiki/facial_feature)
 
-[partialconv](https://github.com/axinc-ai/ailia-models/wiki/partial_conv)
+[partialconv](https://github.com/axinc-ai/ailia-models/wiki/partialconv)
