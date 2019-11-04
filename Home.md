@@ -9,3 +9,5 @@
 [3d-pose-baseline](https://github.com/axinc-ai/ailia-models/wiki/3d-pose-baseline)
 
 [facial_feature](https://github.com/axinc-ai/ailia-models/wiki/facial_feature)
+
+[partialconv](https://github.com/axinc-ai/ailia-models/wiki/partial_conv)
