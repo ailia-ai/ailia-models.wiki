@@ -1,4 +1,4 @@
-```
+```python
 import tf2onnx
 
 sess = tf.Session()
