@@ -11,3 +11,7 @@
 [facial_feature](https://github.com/axinc-ai/ailia-models/wiki/facial_feature)
 
 [partialconv](https://github.com/axinc-ai/ailia-models/wiki/partialconv)
+
+# Server settings
+
+[cors](https://github.com/axinc-ai/ailia-models/wiki/cors)
