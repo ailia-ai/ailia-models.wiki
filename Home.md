@@ -12,6 +12,8 @@
 
 [partialconv](https://github.com/axinc-ai/ailia-models/wiki/partialconv)
 
+[deep-image-matting:(https://github.com/axinc-ai/ailia-models/wiki/deep-image-matting)
+
 # Server settings
 
 [cors](https://github.com/axinc-ai/ailia-models/wiki/cors)
