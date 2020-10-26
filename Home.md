@@ -14,6 +14,8 @@
 
 [deep-image-matting](https://github.com/axinc-ai/ailia-models/wiki/deep-image-matting)
 
+[hand-detection.PyTorch](https://github.com/axinc-ai/ailia-models/wiki/hand-detection.PyTorch)
+
 # Server settings
 
 [cors](https://github.com/axinc-ai/ailia-models/wiki/cors)
