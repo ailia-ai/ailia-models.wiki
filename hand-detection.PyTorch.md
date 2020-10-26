@@ -8,7 +8,7 @@ The warnings below has occurred when you export the model with the original code
 ```
 
 These warnings may be caused by the reason that torch.Size will be changed to constant value when using torch.onnx.export.
-To avoid it, you should change the code ```models/faceboxes.py``` in line 119-137 from
+To avoid it, you should change the code ```models/faceboxes.py``` line 119-137 from
 
 ``` python3
     x = self.conv1(x)
