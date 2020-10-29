@@ -19,7 +19,13 @@ cors-json-file.jsonの中身は下記になります。
       "responseHeader": ["Content-Type"],
       "method": ["GET", "HEAD", "DELETE"],
       "maxAgeSeconds": 3600
-    }
+    },
+    {
+      "origin": ["https://netron.app"],
+      "responseHeader": ["Content-Type"],
+      "method": ["GET", "HEAD", "DELETE"],
+      "maxAgeSeconds": 3600
+    }  
 ]
 ```
 
