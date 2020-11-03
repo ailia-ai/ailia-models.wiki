@@ -19,3 +19,7 @@
 # Server settings
 
 [cors](https://github.com/axinc-ai/ailia-models/wiki/cors)
+
+# Tips for error
+
+[onnxruntime by macOS](https://github.com/axinc-ai/ailia-models/wiki/onnxruntime-by-macOS)
