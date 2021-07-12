@@ -1,3 +1,7 @@
+# History
+
+2021.07.12 Added u2net_human_seg
+
 # Export script
 
 [mobilenetv2](https://github.com/axinc-ai/ailia-models/wiki/mobilenetv2)
