@@ -1,1 +1,0 @@
-2021.07.12 Added u2net-human-seg
