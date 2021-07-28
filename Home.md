@@ -1,6 +1,7 @@
 # History
 
-2021.07.12 Added u2net_human_seg
+- 2021.07.28 Add modnet
+- 2021.07.12 Add u2net_human_seg
 
 # Export script
 
