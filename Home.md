@@ -1,5 +1,6 @@
 # History
 
+- 2021.08.25 Add mediapipe_objectron
 - 2021.08.19 Add transformer-cnn-emotion-recognition
 - 2021.08.06 Add inceptionv4
 - 2021.07.28 Add modnet
