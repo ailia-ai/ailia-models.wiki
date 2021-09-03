@@ -1,5 +1,6 @@
 # History
 
+- 2021.09.03 Add age-gender-recognition
 - 2021.08.28 Add minimal-hand, movenet, mlsd, mmfashion-tryon, pytorch-enet, 3d-object-detection.pytorch
 - 2021.08.25 Add mediapipe_objectron
 - 2021.08.19 Add transformer-cnn-emotion-recognition
