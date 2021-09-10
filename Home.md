@@ -1,5 +1,6 @@
 # History
 
+- 2021.09.10 Add abd-net
 - 2021.09.09 Add vehicle-attributes-recognition-barrier
 - 2021.09.03 Add age-gender-recognition
 - 2021.08.28 Add minimal-hand, movenet, mlsd, mmfashion-tryon, pytorch-enet, 3d-object-detection.pytorch
