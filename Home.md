@@ -1,5 +1,6 @@
 # History
 
+- 2021.09.24 Add wide_resnet50
 - 2021.09.21 Add road-segmentation-adas
 - 2021.09.13 Add vehicle-license-plate-detection-barrier
 - 2021.09.10 Add abd-net
