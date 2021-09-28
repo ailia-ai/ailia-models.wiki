@@ -1,6 +1,6 @@
 # History
 
-- 2021.09.28 Add driver-action-recognition-adas-0002
+- 2021.09.28 Add driver-action-recognition-adas-0002, yolox
 - 2021.09.24 Add wide_resnet50, auto_speech
 - 2021.09.21 Add road-segmentation-adas
 - 2021.09.13 Add vehicle-license-plate-detection-barrier
