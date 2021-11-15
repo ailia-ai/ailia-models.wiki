@@ -1,5 +1,6 @@
 # History
 
+- 2021.11.15 Add FerPlus
 - 2021.10.24 Add ByteTrack
 - 2021.10.09 Add in-shop retriever
 - 2021.10.05 Add RAFT
