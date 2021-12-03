@@ -1,5 +1,6 @@
 # History
 
+- 2021.12.03 Add anime-face-detector
 - 2021.11.25 Add LapDepth , SiamMot, HitNet, BackgroundMattingV2, RestyleEncoder, SAM (ailia SDK 1.2.9)
 - 2021.11.19 Add animeganv2
 - 2021.11.17 Add gpt2, rinna-gpt2
