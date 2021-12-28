@@ -1,6 +1,6 @@
 # History
 
-- 2021.12.28 Add paddleseg, face-anti-spoofing
+- 2021.12.28 Add paddleseg, face-anti-spoofing, cdnet
 - 2021.12.20 Add mobile_object_localizer, sku110k_densedet
 - 2021.12.03 Add anime-face-detector, mlp-mixer
 - 2021.11.25 Add LapDepth , SiamMot, HitNet, BackgroundMattingV2, RestyleEncoder, SAM (ailia SDK 1.2.9)
