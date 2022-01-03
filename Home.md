@@ -1,6 +1,6 @@
 # History
 
-- 2022.01.03 Add Alexnet
+- 2022.01.03 Add Alexnet, clip
 - 2021.12.30 Add invertible_denoising_network
 - 2021.12.28 Add paddleseg, face-anti-spoofing, cdnet
 - 2021.12.20 Add mobile_object_localizer, sku110k_densedet
