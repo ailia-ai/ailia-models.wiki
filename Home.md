@@ -1,5 +1,6 @@
 # History
 
+- 2022.01.05 Add lstr
 - 2022.01.04 Add agllnet
 - 2022.01.03 Add Alexnet, clip
 - 2021.12.30 Add invertible_denoising_network
