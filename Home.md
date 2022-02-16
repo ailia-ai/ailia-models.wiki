@@ -1,5 +1,6 @@
 # History
 
+- 2022.02.16 Add deepfillv2
 - 2022.02.14 Add yolox-ti-lite
 - 2022.02.03 Add real-esrgan
 - 2022.02.02 Add landmarks_classifier_asia
