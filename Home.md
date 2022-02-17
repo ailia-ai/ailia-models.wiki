@@ -1,5 +1,6 @@
 # History
 
+- 2022.02.17 Add cascade_psp
 - 2022.02.16 Add deepfillv2, weather-prediction-from-image, ultra-fast-lane-detection
 - 2022.02.14 Add yolox-ti-lite
 - 2022.02.03 Add real-esrgan
