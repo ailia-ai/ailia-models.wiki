@@ -1,5 +1,6 @@
 # History
 
+- 2022.02.28 Add suim
 - 2022.02.22 Add resnet18, rembg, dexined
 - 2022.02.17 Add cascade_psp, yolov2-tiny
 - 2022.02.16 Add deepfillv2, weather-prediction-from-image, ultra-fast-lane-detection
