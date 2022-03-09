@@ -1,6 +1,6 @@
 # History
 
-- 2022.03.09 Add ax-facial-feature
+- 2022.03.09 Add ax_facial_features
 - 2022.03.02 Add detic, trafic-sign-detection (ailia SDK 1.2.10)
 - 2022.02.28 Add suim
 - 2022.02.22 Add resnet18, rembg, dexined
