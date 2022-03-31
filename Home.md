@@ -1,5 +1,6 @@
 # History
 
+- 2022.03.31 Add pix2pixHD
 - 2022.03.15 Add spade-pytorch
 - 2022.03.09 Add ax_facial_features
 - 2022.03.02 Add detic, trafic-sign-detection (ailia SDK 1.2.10)
