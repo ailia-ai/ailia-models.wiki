@@ -1,5 +1,6 @@
 # History
 
+- 2022.04.04 Update launcher
 - 2022.03.31 Add pix2pixHD
 - 2022.03.15 Add spade-pytorch
 - 2022.03.09 Add ax_facial_features
