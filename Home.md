@@ -1,5 +1,6 @@
 # History
 
+- 2022.04.07 Add swin-transformer
 - 2022.04.05 Add yolov5s6, yolop, easyocr
 - 2022.04.04 Update launcher
 - 2022.03.31 Add pix2pixHD
