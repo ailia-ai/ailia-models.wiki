@@ -1,6 +1,6 @@
 # History
 
-- 2022.04.13 Add NeRF, EgoNet
+- 2022.04.13 Add NeRF, EgoNet, hybridnets
 - 2022.04.11 Add convnext
 - 2022.04.07 Add swin-transformer
 - 2022.04.05 Add yolov5s6, yolop, easyocr
