@@ -1,6 +1,6 @@
 # History
 
-- 2022.05.02 ailia SDK 1.2.11
+- 2022.05.02 (ailia SDK 1.2.11)
 - 2022.04.25 Add PP-LiteSeg
 - 2022.04.22 Add d4lcn
 - 2022.04.13 Add NeRF, EgoNet, hybridnets
