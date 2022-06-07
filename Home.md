@@ -1,5 +1,6 @@
 # History
 
+- 2022.06.07 Add picodet
 - 2022.05.17 Add qd-3dt
 - 2022.05.02 (ailia SDK 1.2.11)
 - 2022.04.25 Add PP-LiteSeg
