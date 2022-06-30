@@ -1,6 +1,6 @@
 # History
 
-- 2022.06.30 Add LatentDiffusionModel-superresolution
+- 2022.06.30 Add LatentDiffusionModel-superresolution, txt2img, inpainting
 - 2022.06.19 Add yolact
 - 2022.06.07 Add picodet
 - 2022.05.17 Add qd-3dt
