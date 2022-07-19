@@ -1,6 +1,6 @@
 # History
 
-- 2022.07.19 Add rcan-it
+- 2022.07.19 Add rcan-it, fastest-det
 - 2022.06.30 Add LatentDiffusionModel-superresolution, txt2img, inpainting
 - 2022.06.19 Add yolact
 - 2022.06.07 Add picodet
