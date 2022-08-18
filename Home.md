@@ -1,5 +1,6 @@
 # History
 
+- 2022.08.17 Add action_clip
 - 2022.08.13 Add mediapipe_pose_world_landmarks, yolov6, yolov7, dfm
 - 2022.07.29 Add swinir, dab-detr, sber-swap (ailia SDK 1.2.12)
 - 2022.07.28 Add places365, gfpgan
