@@ -1,6 +1,6 @@
 # History
 
-- 2022.08.29 Add mobileone, 6drepnet
+- 2022.08.29 Add mobileone, 6d_repnet
 - 2022.08.28 Update detic (opset=16 + grid_sampler)
 - 2022.08.17 Add action_clip
 - 2022.08.13 Add mediapipe_pose_world_landmarks, yolov6, yolov7, dfm
