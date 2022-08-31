@@ -1,5 +1,6 @@
 # History
 
+- 2022.08.31 Add dis
 - 2022.08.29 Add mobileone, 6d_repnet
 - 2022.08.28 Update detic (opset=16 + grid_sampler)
 - 2022.08.17 Add action_clip
