@@ -1,5 +1,6 @@
 # History
 
+- 2022.10.15 Add poly_yolo
 - 2022.10.14 Add mediapipe_holistic
 - 2022.08.31 Add dis
 - 2022.08.29 Add mobileone, 6d_repnet
