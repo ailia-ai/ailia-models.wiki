@@ -1,6 +1,6 @@
 # History
 
-- 2022.10.24 Add crestereo、glip、dehamer、mobilestereonet(ailia SDK 1.2.13)
+- 2022.10.24 Add crestereo、glip、dehamer、mobilestereonet (ailia SDK 1.2.13)
 - 2022.10.19 Add dfe
 - 2022.10.18 Add gfm
 - 2022.10.15 Add poly_yolo, group_vit
