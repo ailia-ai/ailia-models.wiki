@@ -1,5 +1,6 @@
 # History
 
+- 2022.12.04 Add pytorch-superpoint
 - 2022.11.23 Add whisper
 - 2022.11.14 Add film
 - 2022.10.24 Add crestereo、glip、dehamer、mobilestereonet (ailia SDK 1.2.13)
