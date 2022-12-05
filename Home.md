@@ -1,6 +1,6 @@
 # History
 
-- 2022.12.05 Add ap-10k
+- 2022.12.05 Add ap-10k, realesr-animevideov3
 - 2022.12.04 Add pytorch-superpoint
 - 2022.11.23 Add whisper
 - 2022.11.14 Add film
