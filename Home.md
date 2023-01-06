@@ -1,6 +1,6 @@
 # History
 
-- 2023.01.06 Add clap, v2v-posenet
+- 2023.01.06 Add clap, v2v-posenet, crowd_det
 - 2022.12.21 Add encoder4editing, posenet, cosface
 - 2022.12.05 Add ap-10k, realesr-animevideov3
 - 2022.12.04 Add pytorch-superpoint
