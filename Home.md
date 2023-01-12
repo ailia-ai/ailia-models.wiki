@@ -1,5 +1,6 @@
 # History
 
+- 2023.01.12 Add ndlocr_text_recognition
 - 2023.01.11 Add face-detection-adas
 - 2023.01.06 Add clap, v2v-posenet, crowd_det
 - 2022.12.21 Add encoder4editing, posenet, cosface
