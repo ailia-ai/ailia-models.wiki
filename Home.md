@@ -1,6 +1,6 @@
 # History
 
-- 2023.02.06 Add clip ViTL14
+- 2023.02.06 Add clip (ViTL14)
 - 2023.01.16 Add cnngeometric-pytorch
 - 2023.01.12 Add ndlocr_text_recognition, e2pose
 - 2023.01.11 Add face-detection-adas
