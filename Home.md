@@ -1,6 +1,6 @@
 # History
 
-- 2023.02.13 Add person-attributes-recognition-crossroad
+- 2023.02.13 Add person-attributes-recognition-crossroad, yolov
 - 2023.02.06 Add clip (ViTL14)
 - 2023.01.16 Add cnngeometric-pytorch
 - 2023.01.12 Add ndlocr_text_recognition, e2pose
