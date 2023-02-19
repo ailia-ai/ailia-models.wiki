@@ -1,5 +1,6 @@
 # History
 
+- 2023.02.19 Add translate mode to Whisper
 - 2023.02.14 Add CLIP-based-NSFW-Detector
 - 2023.02.13 Add person-attributes-recognition-crossroad, yolov, mtcnn
 - 2023.02.06 Add clip (ViTL14)
