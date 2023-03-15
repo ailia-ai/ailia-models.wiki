@@ -1,5 +1,6 @@
 # History
 
+- 2023.03.15 Add hsemotion
 - 2023.03.02 Add anime-segmentation
 - 2023.02.19 Add translate mode to Whisper
 - 2023.02.14 Add CLIP-based-NSFW-Detector
