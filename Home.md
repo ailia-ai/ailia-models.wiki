@@ -1,5 +1,6 @@
 # History
 
+- 2023.03.23 Add fugumt-en-ja
 - 2023.03.15 Add hsemotion
 - 2023.03.02 Add anime-segmentation
 - 2023.02.19 Add translate mode to Whisper
