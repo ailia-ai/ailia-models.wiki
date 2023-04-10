@@ -1,5 +1,6 @@
 # History
 
+- 2023.04.10 Add footandball
 - 2023.04.07 Add stable-diffusion, bert_sum_ext
 - 2023.03.23 Add fugumt-en-ja
 - 2023.03.15 Add hsemotion
