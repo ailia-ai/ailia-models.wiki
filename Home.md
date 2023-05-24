@@ -1,5 +1,6 @@
 # History
 
+- 2023.05.24 Add wespeaker
 - 2023.05.11 Add sentence-transformers-japanese
 - 2023.04.10 Add footandball
 - 2023.04.07 Add stable-diffusion, bert_sum_ext
