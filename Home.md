@@ -7,7 +7,7 @@
 - 2023.04.07 Add stable-diffusion, bert_sum_ext
 - 2023.03.23 Add fugumt-en-ja
 - 2023.03.15 Add hsemotion
-- 2023.03.02 Add anime-segmentation
+- 2023.03.02 Add anime-segmentation (ailia SDK 1.2.14)
 - 2023.02.19 Add translate mode to Whisper
 - 2023.02.14 Add CLIP-based-NSFW-Detector
 - 2023.02.13 Add person-attributes-recognition-crossroad, yolov, mtcnn
