@@ -1,5 +1,6 @@
 # History
 
+-　2023.06.06 Add yolov8, yolov8-seg (ailia SDK 1.2.14.1)
 - 2023.05.24 Add wespeaker, presumm
 - 2023.05.11 Add sentence-transformers-japanese
 - 2023.04.10 Add footandball
