@@ -1,5 +1,6 @@
 # History
 
+- 2023.08.08 Add rvc
 - 2023.08.03 Add qrcode_wechatqrcode, tacotron2, silero_vad, strong_sort (ailia SDK 1.2.5)
 - 2023.07.06 Add t5_base_japanese_title_generation
 - 2023.06.19 Add bert_maskedlm (bert-base-japanese-char-whole-word-masking, bert-base-japanese-v3, bert-base-japanese-char-v3)
