@@ -1,6 +1,6 @@
 # History
 
-- 2023.08.17 Add BasilMixFixed and SDVaeFtMseOriginal for StableDiffusion
+- 2023.08.17 Add basil_mix and sd_vae for StableDiffusion
 - 2023.08.08 Add rvc
 - 2023.08.03 Add qrcode_wechatqrcode, tacotron2, silero_vad, strong_sort (ailia SDK 1.2.5)
 - 2023.07.06 Add t5_base_japanese_title_generation
