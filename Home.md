@@ -1,5 +1,6 @@
 # History
 
+- 2023.08.23 Add crepe
 - 2023.08.17 Add control_net, basil_mix and sd_vae for StableDiffusion
 - 2023.08.08 Add rvc
 - 2023.08.03 Add qrcode_wechatqrcode, tacotron2, silero_vad, strong_sort (ailia SDK 1.2.5)
