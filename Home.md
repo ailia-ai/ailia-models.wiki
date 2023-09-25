@@ -1,5 +1,6 @@
 # History
 
+- 2023.09.25 Add bertjsc
 - 2023.09.18 Add vall-e-x, facemeshv2
 - 2023.09.07 Add lipgan
 - 2023.08.23 Add crepe
