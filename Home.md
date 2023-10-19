@@ -1,5 +1,6 @@
 # History
 
+- 2023.10.19　Add multilingual-e5
 - 2023.10.08 Add japanese-clip
 - 2023.09.27 Add hat, lightglue
 - 2023.09.25 Add bertjsc
