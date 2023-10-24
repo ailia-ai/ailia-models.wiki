@@ -1,5 +1,6 @@
 # History
 
+- 2023.10.24 Add hifigan
 - 2023.10.20 Add bert_insert_punctuation
 - 2023.10.19 Add multilingual-e5
 - 2023.10.08 Add japanese-clip
