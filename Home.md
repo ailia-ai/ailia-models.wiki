@@ -1,5 +1,6 @@
 # History
 
+- 2023.10.29 Add fugumt-ja-en
 - 2023.10.25 Add use_sr option to sber-swap
 - 2023.10.24 Add hifigan
 - 2023.10.20 Add bert_insert_punctuation
