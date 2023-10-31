@@ -1,6 +1,6 @@
 # History
 
-- 2023.10.31 Update weight of dis_seg
+- 2023.10.31 Add imagenet21k, Update weight of dis_seg
 - 2023.10.29 Add fugumt-ja-en, patchcore, 3ddfa, docshadow
 - 2023.10.25 Add use_sr option to sber-swap
 - 2023.10.24 Add hifigan
