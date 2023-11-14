@@ -1,5 +1,6 @@
 # History
 
+- 2023.11.14 Add GFPGAN v1.4
 - 2023.11.09 Add t5_base_japanese_summarization
 - 2023.11.02 Add t5_whisper_medical
 - 2023.10.31 Add imagenet21k, Update weight of dis_seg
