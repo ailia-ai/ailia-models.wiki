@@ -1,5 +1,6 @@
 # History
 
+- 2023.11.24 Add Segment Anything, BLIP2, Whisper Large V2 and V3 (ailia SDK 1.2.16)
 - 2023.11.14 Add GFPGAN v1.4
 - 2023.11.09 Add t5_base_japanese_summarization
 - 2023.11.02 Add t5_whisper_medical
@@ -17,7 +18,7 @@
 - 2023.08.23 Add crepe
 - 2023.08.17 Add control_net, basil_mix and sd_vae for StableDiffusion
 - 2023.08.08 Add rvc
-- 2023.08.03 Add qrcode_wechatqrcode, tacotron2, silero_vad, strong_sort (ailia SDK 1.2.5)
+- 2023.08.03 Add qrcode_wechatqrcode, tacotron2, silero_vad, strong_sort (ailia SDK 1.2.15)
 - 2023.07.06 Add t5_base_japanese_title_generation
 - 2023.06.19 Add bert_maskedlm (bert-base-japanese-char-whole-word-masking, bert-base-japanese-v3, bert-base-japanese-char-v3)
 - 2023.06.06 Add yolov8, yolov8-seg (ailia SDK 1.2.14.1)
