@@ -1,5 +1,6 @@
 # History
 
+- 2023.12.04 Add distli-whisper
 - 2023.11.24 Add Segment Anything, BLIP2, Whisper Large V2 and V3 (ailia SDK 1.2.16)
 - 2023.11.14 Add GFPGAN v1.4
 - 2023.11.09 Add t5_base_japanese_summarization
