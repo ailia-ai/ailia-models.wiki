@@ -1,6 +1,6 @@
 # History
 
-- 2023.01.27 Add mivolo
+- 2024.01.27 Add mivolo
 - 2023.12.09 Add riffusion
 - 2023.12.05 Add facenet-pytorch, centroids-reid, nafnet, daclip-sde
 - 2023.12.04 Add distil-whisper
