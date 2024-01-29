@@ -1,6 +1,6 @@
 # History
 
-- 2024.01.29 Add rife
+- 2024.01.29 Add rife, layout_parsing
 - 2024.01.27 Add mivolo
 - 2023.12.09 Add riffusion
 - 2023.12.05 Add facenet-pytorch, centroids-reid, nafnet, daclip-sde
