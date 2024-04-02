@@ -1,6 +1,6 @@
 # History
 
-- 2024.04.02 Add zoe_depth, face_fusion
+- 2024.04.02 Add zoe_depth, facefusion
 - 2024.04.01 Add pytorch-fcn (ailia SDK 1.3.0)
 - 2024.03.31 Add bert-network-packet-flow-header-payload
 - 2024.03.29 Add falcon-adapter-network-packet, pyannote-audio
