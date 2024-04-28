@@ -1,5 +1,6 @@
 # History
 
+- 2024.04.28 Add marigold
 - 2024.04.08 The ailia SDK can now be installed via pip.
 - 2024.04.02 Add zoe_depth, facefusion
 - 2024.04.01 Add pytorch-fcn (ailia SDK 1.3.0)
