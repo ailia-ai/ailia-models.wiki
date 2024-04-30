@@ -1,5 +1,6 @@
 # History
 
+- 2024.04.30 Add cross-encoder-mmarco
 - 2024.04.28 Add marigold
 - 2024.04.08 The ailia SDK can now be installed via pip.
 - 2024.04.02 Add zoe_depth, facefusion
