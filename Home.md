@@ -1,5 +1,6 @@
 # History
 
+- 2024.05.26 Add e5 (LayerNorm version)
 - 2024.04.30 Add cross_encoder_mmarco
 - 2024.04.28 Add marigold
 - 2024.04.08 The ailia SDK can now be installed via pip.
