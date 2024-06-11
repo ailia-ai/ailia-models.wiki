@@ -1,5 +1,6 @@
 # History
 
+- 2024.06.11 Add gpt-sovits, reazon speech, reazon speech2 (ailia SDK 1.4.0)
 - 2024.05.28 Add kotoba-whisper
 - 2024.05.26 Add multilingual-e5 (LayerNorm version)
 - 2024.04.30 Add cross_encoder_mmarco
