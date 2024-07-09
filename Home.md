@@ -1,6 +1,7 @@
 # History
 
-- 2024.06/26 Add g2p_en
+- 2024.07.09 Add GroundingDINO
+- 2024.06.26 Add g2p_en
 - 2024.06.24 Add soundchoice-g2p
 - 2024.06.11 Add gpt-sovits, reazon speech, reazon speech2 (ailia SDK 1.4.0)
 - 2024.05.28 Add kotoba-whisper
