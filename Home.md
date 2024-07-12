@@ -1,5 +1,6 @@
 # History
 
+- 2024.07.12 Add llava
 - 2024.07.09 Add GroundingDINO
 - 2024.06.26 Add g2p_en
 - 2024.06.24 Add soundchoice-g2p
