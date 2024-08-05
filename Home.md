@@ -1,5 +1,6 @@
 # History
 
+- 2024.08.05 Migrate to ailia Tokenizer 1.3 from Transformers
 - 2024.07.16 Add grounded_sam
 - 2024.07.12 Add llava
 - 2024.07.09 Add GroundingDINO
