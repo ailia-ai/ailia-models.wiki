@@ -1,5 +1,6 @@
 # History
 
+- 2024.08.09 Add mahalanobis-ad
 - 2024.08.08 Add sdxl-turbo, sd-turbo
 - 2024.08.05 Migrate to ailia Tokenizer 1.3 from Transformers
 - 2024.07.16 Add grounded_sam
