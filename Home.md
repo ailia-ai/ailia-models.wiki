@@ -1,6 +1,6 @@
 # History
 
-- 2024.08.10 Add TripoSR
+- 2024.08.10 Add TripoSR, japanese-reranker-cross-encoder
 - 2024.08.09 Add mahalanobis-ad, t5_base_japanese_ner, hands_segmentation_pytorch
 - 2024.08.08 Add sdxl-turbo, sd-turbo
 - 2024.08.05 Migrate to ailia Tokenizer 1.3 from Transformers
