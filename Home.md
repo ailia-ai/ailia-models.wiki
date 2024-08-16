@@ -1,6 +1,6 @@
 # History
 
-- 2024.08.16 Add latent-consistency-model-txt2img
+- 2024.08.16 Add latent-consistency-model-txt2img, fbcnn
 - 2024.08.15 Add volo, elegant, depth_anything, drbn_skf, codeformer, dtln
 - 2024.08.10 Add TripoSR, japanese-reranker-cross-encoder
 - 2024.08.09 Add mahalanobis-ad, t5_base_japanese_ner, hands_segmentation_pytorch
