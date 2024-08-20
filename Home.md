@@ -1,5 +1,6 @@
 # History
 
+- 2024.08.20 Add bert_ner_japanese
 - 2024.08.16 Add latent-consistency-model-txt2img, fbcnn
 - 2024.08.15 Add volo, elegant, depth_anything, drbn_skf, codeformer, dtln
 - 2024.08.10 Add TripoSR, japanese-reranker-cross-encoder
