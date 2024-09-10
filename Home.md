@@ -1,5 +1,6 @@
 # History
 
+- 2024.09.10 Add segment-anything-2 (video mode)
 - 2024.08.27 Add segment-anything-2 (image mode)
 - 2024.08.20 Add bert_ner_japanese
 - 2024.08.16 Add latent-consistency-model-txt2img, fbcnn
