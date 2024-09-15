@@ -1,6 +1,6 @@
 # History
 
-- 2024.09.15 Add bert-vits2
+- 2024.09.15 Add bert-vits2, pytorch_wavenet
 - 2024.09.12 Add gpt-sovits-v2
 - 2024.09.10 Add segment-anything-2 (video mode)
 - 2024.08.27 Add segment-anything-2 (image mode)
