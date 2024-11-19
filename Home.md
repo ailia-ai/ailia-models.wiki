@@ -1,5 +1,6 @@
 # History
 
+- 2024.11.19 Add qwen2-vl, live-portrait (ailia SDK 1.5)
 - 2024.10.09 Add whisper-v3-turbo
 - 2024.10.02 Add florence2
 - 2024.09.15 Add bert-vits2, pytorch_wavenet
