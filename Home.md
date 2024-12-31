@@ -1,6 +1,6 @@
 # History
 
-- 2024.12.31 Add clip-japanese-base
+- 2024.12.31 Add clip-japanese-base, timesfm
 - 2024.12.29 Add SAM2.1, span
 - 2024.12.18 Update ONNX file of prompt encoder for SAM
 - 2024.12.17 Add yolov10, yolov11
