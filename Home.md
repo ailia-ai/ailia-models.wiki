@@ -1,6 +1,6 @@
 # History
 
-- 2025.01.01 Add RT-DETRv2, gazelle
+- 2025.01.01 Add RT-DETRv2, gazelle, lama
 - 2024.12.31 Add clip-japanese-base, timesfm
 - 2024.12.29 Add SAM2.1, span
 - 2024.12.18 Update ONNX file of prompt encoder for SAM
