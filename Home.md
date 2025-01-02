@@ -1,6 +1,6 @@
 # History
 
-- 2025.01.02 Add qwen_audio
+- 2025.01.02 Add qwen_audio, audio_sep
 - 2025.01.01 Add RT-DETRv2, gazelle, lama, anything_v3, depth_anything_controlnet, deepfacelive, llava-jp
 - 2024.12.31 Add clip-japanese-base, timesfm
 - 2024.12.29 Add SAM2.1, span
