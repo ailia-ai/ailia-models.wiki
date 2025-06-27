@@ -1,6 +1,6 @@
 # History
 
-- 2025.06.27 Add edge-sam
+- 2025.06.27 Add edge_sam
 - 2025.04.19 Add yolov11-seg, gpt-sovits-v3
 - 2025.02.28 Add multilingual-minilmv2
 - 2025.01.02 Add qwen_audio, audiosep
