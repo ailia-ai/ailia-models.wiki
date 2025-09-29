@@ -1,5 +1,6 @@
 # History
 
+- 2025.09.29 Add ruri-v3 embedding
 - 2025.09.22 Add paddleocr_v3
 - 2025.07.17 Add 6d_repnet_360, siglip2
 - 2025.06.27 Add edge_sam
