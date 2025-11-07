@@ -1,6 +1,6 @@
 # History
 
-- 2025.11.03 Add fp16 version of whisper tiny and base
+- 2025.11.03 Add fp16 version of whisper tiny and base (small, medium, and turbo have already been supported in the past)
 - 2025.09.29 Add ruri-v3 (embedding)
 - 2025.09.22 Add paddleocr_v3
 - 2025.07.17 Add 6d_repnet_360, siglip2
