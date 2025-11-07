@@ -1,5 +1,6 @@
 # History
 
+- 2025.11.07 Add MobileSAM (ailia SDK 1.6)
 - 2025.11.03 Add fp16 version of whisper tiny and base (small, medium, and turbo have already been supported)
 - 2025.09.29 Add ruri-v3 (embedding)
 - 2025.09.22 Add paddleocr_v3
