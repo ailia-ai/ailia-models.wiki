@@ -1,6 +1,6 @@
 # History
 
-- 2025.12.01 Add glass
+- 2025.12.01 Add glass, mobilevlm
 - 2025.11.07 Add mobile_sam, yolox_body_head_hand_face, yolov12 (ailia SDK 1.6)
 - 2025.11.03 Add fp16 version of whisper tiny and base (small, medium, and turbo have already been supported)
 - 2025.09.29 Add ruri-v3 (embedding)
