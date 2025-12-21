@@ -1,5 +1,6 @@
 # History
 
+- 2025.12.21 Add silerovad v5, v6, v6_2
 - 2025.12.17 Add sensevoice, cosyvoice2
 - 2025.12.01 Add glass, mobilevlm, donut
 - 2025.11.07 Add mobile_sam, yolox_body_head_hand_face, yolov12 (ailia SDK 1.6)
