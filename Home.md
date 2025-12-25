@@ -1,5 +1,6 @@
 # History
 
+- 2025.12.25 Add samurai, cotracker3 (ailia SDK 1.6.1)
 - 2025.12.21 Add silerovad v5, v6, v6_2
 - 2025.12.17 Add sensevoice, cosyvoice2
 - 2025.12.01 Add glass, mobilevlm, donut
