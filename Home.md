@@ -1,6 +1,6 @@
 # History
 
-- 2025.12.30 Add demucs
+- 2025.12.30 Add demucs, latentsync
 - 2025.12.26 Add sadtalker
 - 2025.12.25 Add samurai, cotracker3 (ailia SDK 1.6.1)
 - 2025.12.21 Add silerovad v5, v6, v6_2
