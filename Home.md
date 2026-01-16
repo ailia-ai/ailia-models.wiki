@@ -1,5 +1,6 @@
 # History
 
+- 2026.01.16 Add embeddinggemma
 - 2025.12.30 Add demucs, latentsync
 - 2025.12.26 Add sadtalker
 - 2025.12.25 Add samurai, cotracker3 (ailia SDK 1.6.1)
