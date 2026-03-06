@@ -1,5 +1,6 @@
 # History
 
+- 2026.03.06 Add depth_anything_v2
 - 2026.03.04 Add gpt-sovits-v2-pro, bevformer, uniad
 - 2026.03.02 Add g2pw, gpt-sovits-v1, v2, v3 (chinese)
 - 2026.01.16 Add embeddinggemma
