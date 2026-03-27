@@ -1,7 +1,7 @@
 # History
 
-- 2026.03.27 Add gpt-sovits-v2pro-int4 (required ORT)
-- 2026.03.23 Add qwen2vl-int4 (required ORT)
+- 2026.03.27 Add gpt-sovits-v2pro-int4, whisper-int4 (currently required ORT)
+- 2026.03.23 Add qwen2vl-int4 (currently required ORT)
 - 2026.03.12 Add depth_anything_v3, depth_pro
 - 2026.03.06 Add depth_anything_v2
 - 2026.03.04 Add gpt-sovits-v2-pro, bevformer, uniad
