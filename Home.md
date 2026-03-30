@@ -1,5 +1,6 @@
 # History
 
+- 2026.03.30 Add auto mode for segment-anything-v2
 - 2026.03.27 Add gpt-sovits-v2pro-int4, whisper-int4, sensevoice-int4 (currently required ORT)
 - 2026.03.23 Add qwen2vl-int4 (currently required ORT)
 - 2026.03.12 Add depth_anything_v3, depth_pro
