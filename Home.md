@@ -1,5 +1,6 @@
 # History
 
+- 2026.06.18 Add detr
 - 2026.06.15 Add segment-anything-3.1
 - 2026.05.01 Add segformer, moirai, chronos2
 - 2026.03.30 Add auto mode for segment-anything-v2
