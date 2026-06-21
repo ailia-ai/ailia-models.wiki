@@ -1,5 +1,6 @@
 # History
 
+- 2026.06.21 Add lite-whisper
 - 2026.06.19 Add aesthetic-predictor
 - 2026.06.18 Add detr, qwen3-embedding
 - 2026.06.15 Add segment-anything-3.1
