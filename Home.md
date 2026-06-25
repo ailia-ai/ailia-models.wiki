@@ -1,6 +1,6 @@
 # History
 
-- 2026.06.25 Add qwen2.5-vl
+- 2026.06.25 Add qwen2.5-vl, siglip-multilingual
 - 2026.06.21 Add lite-whisper, ruri-v3-reranker (fix ruri-v3 tokenizer)
 - 2026.06.19 Add aesthetic-predictor
 - 2026.06.18 Add detr, qwen3-embedding
