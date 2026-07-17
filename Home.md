@@ -1,6 +1,6 @@
 # History
 
-- 2026.07.17 Add dinov3
+- 2026.07.17 Add dinov3, qwen3_vl
 - 2026.06.26 Add qwen3-tts
 - 2026.06.25 Add qwen2.5-vl, siglip-multilingual
 - 2026.06.21 Add lite-whisper, ruri-v3-reranker (fix ruri-v3 tokenizer)
