@@ -1,5 +1,6 @@
 # History
 
+- 2026.08.08 (numpy2 support)
 - 2026.08.03 (We displayed a category list on the top page and moved the model list inside each category.)
 - 2026.07.24 Add sdxl
 - 2026.07.17 Add dinov3, qwen3_vl
