@@ -1,10 +1,11 @@
 # History
 
+- 2026.08.14 Add qwen3-tts (1.7B)
 - 2026.08.08 (numpy2 support)
 - 2026.08.03 (We displayed a category list on the top page and moved the model list inside each category.)
 - 2026.07.24 Add sdxl
 - 2026.07.17 Add dinov3, qwen3_vl
-- 2026.06.26 Add qwen3-tts
+- 2026.06.26 Add qwen3-tts (0.6B)
 - 2026.06.25 Add qwen2.5-vl, siglip-multilingual
 - 2026.06.21 Add lite-whisper, ruri-v3-reranker (fix ruri-v3 tokenizer)
 - 2026.06.19 Add aesthetic-predictor
