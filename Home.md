@@ -1,5 +1,6 @@
 # History
 
+- 2026.08.25 Add voicesplit
 - 2026.08.14 Add qwen3-tts (1.7B)
 - 2026.08.08 (numpy2 support)
 - 2026.08.03 (We displayed a category list on the top page and moved the model list inside each category.)
