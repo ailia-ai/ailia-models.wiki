@@ -1,5 +1,6 @@
 # History
 
+- 2026.09.14 Add ailia_glasses_removal, ailia_age_gender
 - 2026.08.25 Add voicesplit
 - 2026.08.14 Add qwen3-tts (1.7B)
 - 2026.08.08 (numpy2 support)
