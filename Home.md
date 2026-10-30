@@ -1,5 +1,6 @@
 # History
 
+- 2026.10.30 Add qwen3-tts-streaming (ailia SDK 1.7)
 - 2026.10.29 Add embeddinggemma-2
 - 2026.09.14 Add ailia_glasses_removal, ailia_age_gender
 - 2026.08.25 Add voicesplit
