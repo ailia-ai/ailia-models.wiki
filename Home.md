@@ -1,6 +1,6 @@
 # History
 
-- 2026.10.31 Add colqwen2
+- 2026.10.31 Add colqwen2, qwen3-reranker (ailia Tokenizer 1.7)
 - 2026.10.30 Add qwen3-tts-streaming, ailia_voice_filter, ailia_glasses_removal (ailia SDK 1.7)
 - 2026.10.29 Add embeddinggemma-2
 - 2026.09.14 Add ailia_glasses_removal, ailia_age_gender
