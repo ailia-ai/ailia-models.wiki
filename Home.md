@@ -1,6 +1,6 @@
 # History
 
-- 2026.11.10 Add depth_anything_v2_metric_depth
+- 2026.11.10 Add depth_anything_v2_metric_depth, emotion2vec
 - 2026.11.02 Add see-through
 - 2026.10.31 Add colqwen2, qwen3-reranker (ailia Tokenizer 1.7)
 - 2026.10.30 Add qwen3-tts-streaming, ailia_voice_filter, ailia_glasses_removal (ailia SDK 1.7)
