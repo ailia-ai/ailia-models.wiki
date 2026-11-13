@@ -1,5 +1,6 @@
 # History
 
+- 2026.11.13 Add video_depth_anything
 - 2026.11.10 Add depth_anything_v2_metric_depth, emotion2vec
 - 2026.11.02 Add see-through
 - 2026.10.31 Add colqwen2, qwen3-reranker (ailia Tokenizer 1.7)
