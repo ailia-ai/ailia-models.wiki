@@ -1,6 +1,6 @@
 # History
 
-- 2026.12.02 Add aesthetic_predictor_v2
+- 2026.12.02 Add aesthetic-predictor-v2
 - 2026.11.13 Add video_depth_anything
 - 2026.11.10 Add depth_anything_v2_metric_depth, emotion2vec
 - 2026.11.02 Add see-through
